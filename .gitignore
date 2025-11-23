@@ -1,0 +1,7 @@
+node_modules
+# Ignore environment files and local data
+backend/.env
+backend/.env.*
+*.env
+*.env.local
+*.log
